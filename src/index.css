@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; color: #171816; background: #f6f5f0; font-synthesis: none; text-rendering: optimizeLegibility; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, input, textarea, select { font: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px solid #a6c931; outline-offset: 3px; }
+::selection { background: #d8f36a; color: #171816; }
+.container-shell { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+.eyebrow { font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.display-title { font-family: 'Manrope', sans-serif; letter-spacing: -.065em; line-height: .98; }
+.btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: #171816; color: white; border-radius: 999px; padding: 14px 22px; font-size: 13px; font-weight: 700; transition: background .2s, transform .2s; }
+.btn-primary:hover { background: #3a3d34; transform: translateY(-2px); }
+.btn-lime { display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: #d8f36a; color: #171816; border-radius: 999px; padding: 14px 22px; font-size: 13px; font-weight: 700; transition: transform .2s, background .2s; }
+.btn-lime:hover { background: #c8e653; transform: translateY(-2px); }
+.input-field { width: 100%; background: #fff; border: 1px solid #e4e4dc; border-radius: 12px; padding: 14px 15px; color: #171816; font-size: 14px; outline: none; transition: border .2s, box-shadow .2s; }
+.input-field:focus { border-color: #9fbf39; box-shadow: 0 0 0 3px rgba(216,243,106,.25); }
+.input-field::placeholder { color: #a2a49b; }
+.product-image { transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.product-card:hover .product-image { transform: scale(1.045); }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
